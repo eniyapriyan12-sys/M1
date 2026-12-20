@@ -10,10 +10,40 @@ Write a C program to read 3 characters one by one and print the characters in a 
 4.	End the program.
 
 ## PROGRAM:
+#include <stdio.h>
 
+int main()
+{
+    char ch1, ch2, ch3;
+
+    printf("Enter the first character: ");
+    scanf("%c", &ch1);
+
+    printf("Enter the second character: ");
+    scanf(" %c", &ch2);
+
+    printf("Enter the third character: ");
+    scanf(" %c", &ch3);
+
+    printf("\nThe characters in original order are:\n");
+    printf("%c %c %c\n", ch1, ch2, ch3);
+
+    printf("\nThe characters in reverse order are:\n");
+    printf("%c %c %c\n", ch3, ch2, ch1);
+
+    return 0;
+}
 ## OUTPUT:
 
+Enter the first character: A
+Enter the second character: B
+Enter the third character: C
 
+The characters in original order are:
+A B C
+
+The characters in reverse order are:
+C B A
 
 
 
