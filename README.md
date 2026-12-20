@@ -36,7 +36,9 @@ int main()
 ## OUTPUT:
 
 Enter the first character: A
+
 Enter the second character: B
+
 Enter the third character: C
 
 The characters in original order are:
