@@ -104,9 +104,11 @@ int main()
 # OUTPUT:
 
 Enter a number: 10
+
 10 is a positive number
 
 Enter a number: -5
+
 -5 is not a positive number
 
 
@@ -151,6 +153,7 @@ int main()
 ## OUTPUT:
 
 Enter two fraction numbers: 12.5 8.5
+
 Minimum number = 8.5
 
 
@@ -199,7 +202,9 @@ int main()
 
 ## OUTPUT:
 
+
 Enter a number: 1
+
 The input value is equal to 1
 
 
@@ -272,8 +277,11 @@ int main()
 
 ## OUTPUT:
 Enter marks of three subjects: 75 65 80
+
 Total Marks = 220
+
 Percentage = 73.33%
+
 Division: First
 ## RESULT:
 The program successfully takes three subject marks, calculates the total and percentage, and correctly determines the division based on predefined grading logic.
