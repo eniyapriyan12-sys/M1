@@ -79,16 +79,35 @@ Write a C program to read A values and check whether A is positive number or not
 
 # PROGRAM:
 
+#include <stdio.h>
+
+int main()
+{
+    int A;
+
+    printf("Enter a number: ");
+    scanf("%d", &A);
+
+    if (A > 0)
+    {
+        printf("%d is a positive number", A);
+    }
+    else
+    {
+        printf("%d is not a positive number", A);
+    }
+
+    return 0;
+}
+
+
 # OUTPUT:
 
+Enter a number: 10
+10 is a positive number
 
-
-
-
-
-
-
-
+Enter a number: -5
+-5 is not a positive number
 
 
 # RESULT:
@@ -113,9 +132,26 @@ Write a program to find minimum between two fraction numbers using conditional o
 
 ## PROGRAM:
 
+#include <stdio.h>
+
+int main()
+{
+    float a, b, min;
+
+    printf("Enter two fraction numbers: ");
+    scanf("%f %f", &a, &b);
+
+    min = (a < b) ? a : b;
+
+    printf("Minimum number = %.2f", min);
+
+    return 0;
+}
+
 ## OUTPUT:
 
-
+Enter two fraction numbers: 12.5 8.5
+Minimum number = 8.5
 
 
 
@@ -144,9 +180,27 @@ Write a C program to check whether the input value is equal to 1 using simple if
 
 ## PROGRAM:
 
+#include <stdio.h>
+
+int main()
+{
+    int num;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    if (num == 1)
+    {
+        printf("The input value is equal to 1");
+    }
+
+    return 0;
+}
+
 ## OUTPUT:
 
-
+Enter a number: 1
+The input value is equal to 1
 
 
 
@@ -180,8 +234,47 @@ c.	Else if percentage >= 36: Print “Division = Pass”
 10.	End
 ## PROGRAM:
 
-## OUTPUT:
+#include <stdio.h>
 
+int main()
+{
+    int m1, m2, m3, total;
+    float percentage;
+
+    printf("Enter marks of three subjects: ");
+    scanf("%d %d %d", &m1, &m2, &m3);
+
+    total = m1 + m2 + m3;
+    percentage = total / 3.0;
+
+    printf("Total Marks = %d\n", total);
+    printf("Percentage = %.2f%%\n", percentage);
+
+    if (m1 < 35 || m2 < 35 || m3 < 35)
+    {
+        printf("Division: Fail");
+    }
+    else if (percentage >= 60)
+    {
+        printf("Division: First");
+    }
+    else if (percentage >= 50)
+    {
+        printf("Division: Second");
+    }
+    else
+    {
+        printf("Division: Pass");
+    }
+
+    return 0;
+}
+
+## OUTPUT:
+Enter marks of three subjects: 75 65 80
+Total Marks = 220
+Percentage = 73.33%
+Division: First
 ## RESULT:
 The program successfully takes three subject marks, calculates the total and percentage, and correctly determines the division based on predefined grading logic.
 
